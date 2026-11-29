@@ -23,3 +23,24 @@ print("today's weather is \(word)")
 #take example:
 if 3! = 1 {print(hello world
 				}
+
+#we actually use \() to make a insert to a content 
+#take example:
+var a:String
+a = "good day"
+print("today is a \(a)")
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
