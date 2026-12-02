@@ -22,3 +22,23 @@ for things in fruit {
     }
  // code without "else" is the same in this condition
 }
+
+//we use the "switch" code to change the task by valuing(let) the variable
+let lightdensity = 89
+
+switch lightdensity {
+case 0...5 :
+    print("low")
+    
+case 6...10 :
+    print("medium")
+    
+case 11..<100 :
+    print("high to explode!")
+    
+default :
+    print("off")
+    
+    
+}
+//so in this case the terminal will output "high to explode!"
