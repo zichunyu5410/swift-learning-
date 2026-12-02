@@ -45,3 +45,14 @@ for _ in 1...10{
        print("\(people[i]) is \(actions[i])")
         
     }}
+//we can also use something like for in for ,to create a loop with partial loops:
+var people = ["good people","bad people","pushy people"]
+var actions = ["great","not great","overbearing"]
+for i in 0..<people.count {
+    var str = "\(people[i]) are "
+    for _ in 1...5 {
+        str += "\(actions[i])"
+    } 
+    print(str)
+}
+
