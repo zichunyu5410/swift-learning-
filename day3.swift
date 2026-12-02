@@ -38,3 +38,10 @@ for i in 0...2 {
     print("\(people[i]) is \(actions[i])")
 }
 // remember if we want to use the dictionary, we need i to start from "0"
+
+//to loop the loop ,we can let loop into loop ,nearly infinite time
+for _ in 1...10{
+    for i in 0...2 {
+       print("\(people[i]) is \(actions[i])")
+        
+    }}
