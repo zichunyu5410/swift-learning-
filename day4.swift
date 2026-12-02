@@ -58,3 +58,10 @@ func method(_ flo: String){
 }
 method("orchid")
 //because we needn't write the argument, the argument right now is just useless, to not only get convenient from parameter name , but also omit to write argument , we always right "_ \parameter name\" instead of "_ \argument label\ \parameter name\"
+//another example,shows that we can use mutiple time funciton just changing the argument and code it
+func notice(_ not:String){
+    print("be careful of the \(not)")
+}
+notice("floor")
+notice("stair")
+notice("eating too much to boom!")
