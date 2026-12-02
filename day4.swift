@@ -42,3 +42,19 @@ default :
     
 }
 //so in this case the terminal will output "high to explode!"
+
+
+//there are two types of argument:argument label & parameter name ,in the following example , the argument label is "food type", the parameter name is "fod"
+// the argument name can be used everywhere with function name(e.g. menu),but the parameter name can only be used inside {}, it can only work inside the function,but not the external code area.
+//evidently the parameter name is just a convenient stuff being used to make the decription of the function easier.
+
+func menu(foodtype fod:String) {
+    print("\(fod) cook with potato")
+}
+menu(foodtype: "milk")
+//we can see that when we plug in the value , we need to write its argument first, which is not convenient, we can add "_" in front of the argument, so that we can avoid to write the argument.(remember to add the blank after "_")
+func method(_ flo: String){
+    print("create a suitable environment for \(flo)")
+}
+method("orchid")
+//because we needn't write the argument, the argument right now is just useless, to not only get convenient from parameter name , but also omit to write argument , we always right "_ \parameter name\" instead of "_ \argument label\ \parameter name\"
