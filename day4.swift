@@ -65,3 +65,31 @@ func notice(_ not:String){
 notice("floor")
 notice("stair")
 notice("eating too much to boom!")
+
+// we can use function nearly everywhere , even inside the "if" ,"else" or the other code
+
+//we use "->" to show the transformation between input and out put , we use "{return}" todo that
+func guess (_ veg:String) -> Bool {
+    if veg == "lettuce" {return false}
+    
+    if veg == "apple" {return true}
+    else {
+        print("maybe a drink?")
+   return false     
+    }
+
+}
+
+if guess("apple"){
+    print("juicy")
+}
+// we actually use the function in here,"if guess("apple"), which equal to "if true",in this case the "condition" is forever "true",so the content inside{} will surely be run 
+// by contrast, the code under this markdown ,"guess("lettuce") is forever "false",which means the "condition" will never be true, and the content inside {} will never be run 
+if guess("lettuce"){
+    print("healthy")
+}
+//the code underneath will end up in "maybe a drink" first(because the upper function's definition) , printing "no" or not is depend on the upper code's else return,when:'else {print("maybe a drink?") return ture }', "no" will be printed
+  
+if guess("durian") {
+    print("no")
+}
