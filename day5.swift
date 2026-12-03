@@ -26,3 +26,6 @@ else{
     print("invalid status")
     //when status is nil, this code run.
 }
+
+
+//December forth, continue learning code optionals, starting from around 7minutes.
