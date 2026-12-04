@@ -28,4 +28,3 @@ else{
 }
 
 
-//December forth, continue learning code optionals, starting from around 7minutes.
