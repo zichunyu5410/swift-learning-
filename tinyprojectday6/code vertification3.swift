@@ -1,14 +1,18 @@
 //framework use loop and arrays
-//NOT FINISH
-func putcode (_ code:String) -> String {
+func putcode (code:String) -> String? {
     switch code {
     case "hello world": return "right"
-    case "bach to mars": return "right"
-    default: return "wrong"
+    case "back to mars": return "right"
+    case "(put your code here)": return "please write your code"
+    default: return nil
     }
 }
-var codespace: [String] = ["hello world","back to mars","other"]
-let trans = putcode("helloworld")
-for i in 0...2 {
-    if codespace[i] == 
+var codespace: [String] = ["right","please write your code"]
+
+let trans = putcode(code:"(put your code here)")
+
+for i in 0...1 {
+    if codespace[i] == trans{
+        print(trans!)
+    }
 }
