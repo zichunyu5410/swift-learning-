@@ -36,3 +36,22 @@ if let trans = str {
 else{
     print("no good")
 }
+// we use "variable(let variable2:...)" to show one of the nature of the variable
+//anyway the nature may be a selection tools of output
+
+enum foodtype {
+    case apple
+    case cola (volume:Int)
+   
+}
+func getfood(_ str:foodtype) -> String? {
+    switch str {
+    case .apple: return "good"
+    case .cola (let volume) where volume > 500 : return "fantastic"
+    case .cola : return "soso"
+    }
+    return nil
+
+}
+getfood( .cola(volume: 200))
+getfood( .apple)
