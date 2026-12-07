@@ -1,6 +1,7 @@
 //throws,throw,do.try.catch
 //we use "throws" to mark a function whose statement is unknown , and we use throw means to tell the system that this condition IS WRONG. we use "try" to try a unknown function and use "do{}//catch{}"structure to carry it
-// for example:
+// for example:THIS CODE IS INVALID,
+// REMEMBER TO CORRECT THIS PART FOR AN ISSUE
 enum myError:Error {
     case  error
     case  notfound
@@ -30,8 +31,6 @@ do{
     
     print(myError.notfound)
 }
-
-//struct
 
 //guard...else{}
 func greet(_ name: String?) {
@@ -72,4 +71,3 @@ func string(_ str:String?){
 }
 string(nil)
 
-//try to combine all the code:
