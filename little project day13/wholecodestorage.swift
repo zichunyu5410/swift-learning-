@@ -1,4 +1,4 @@
-//PROJECT
+//PROJECT.
 //personal recommendation:colour preference and food flavour alike,proof the plant you may like intersectly
 // this project's data is all created radomly,NOTHING in the data is proofed by science
 
