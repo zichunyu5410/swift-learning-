@@ -1,4 +1,4 @@
-//mindmap:give each option a tag(with no limit optional arrays),let tag be a arrays , cross certify the tag and label,output the answer
+//mindmap:give each option a tag(with no limit optional arrays),let tag be a arrays , cross vertify the tag and label,output the answer
 
 // valid function for result 1 
 import Foundation 
